@@ -1,0 +1,178 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+}
+
+header{
+    background-color: rgb(72, 160, 215);
+    font-size: xx-large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    bottom: 400px;
+    width: 100%;
+}
+a{
+    text-decoration: none;
+    font-size: large;
+    color: white;
+}
+
+li{
+    list-style: none;
+}
+nav{
+    text-align: center;
+    width: auto;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: -30px;
+}
+img{
+    height: 80px;
+    width: 350px;
+    margin-top: -20px;
+    padding-right: 190px;
+}
+a:hover{
+    color: black;
+}
+.bg-box{
+    background-color: rgb(196, 223, 232);
+    margin-top: 120px;
+    margin-right: 300px;
+    margin-left: 300px;
+    width:auto;
+    height: 600px;
+
+}
+.three-boxes{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding-top: 100px;
+    gap: 30px;
+    cursor: pointer;
+
+
+
+}
+.company{
+    background-color: white;
+    border-radius: 5px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative;
+    padding-bottom: 20px;
+    height: 295px;
+    margin: 25px;
+
+
+}
+.company h1{
+    background-color: rgb(1, 177, 247);
+    color: white;
+    padding: 15px 0;
+    margin: 0;
+    font-size: 18px;
+}
+.Corporate.box h1{
+    background-color:  #16e120;
+    font-size: large;
+    font-weight: bold;
+    margin-top: -4px;
+    height: 40px;
+    padding-top:12px;
+    color: white;
+    
+
+}
+.Corporate{
+    background-color: white;
+    border-radius: 5px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative;
+    padding-bottom: 20px;
+    height: 320px;
+}
+
+
+.most-popular{
+  background-color: #086908;
+  color: #0eee0e;
+  font-size: 14px;
+  padding: 10px 0;
+  font-weight: bold;
+  height: 40px;
+  
+}
+.Corporate ol{
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+.Corporate ol li{
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+.company ol{
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+.company ol li{
+    padding: 10px 0;
+    font-size: 16px;
+}
+.Mnc{
+    background-color: white;
+    border-radius: 5px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative;
+    padding-bottom: 20px;
+    height: 294px;
+    margin-top: 25px;
+}
+.Mnc h1{
+    background-color:  rgb(1, 177, 247);
+    color: white;
+    padding: 15px 0;
+    margin: 0;
+    font-size: 18px;
+}
+.Mnc ol{
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+}
+.Mnc ol li{
+     padding: 10px 0;
+    font-size: 16px;
+}
+.footer{
+    background-color: rgb(72, 160, 215);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    bottom:0;
+    width: 100%;  
+    position:relative;
+    font-size: 14px;
+}
+.footer a{
+    color: white;
+    text-decoration: underline;
+}
