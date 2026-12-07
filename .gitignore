@@ -1,4 +1,4 @@
-# Ignore everything in the workspace except Team Infosoft website files
+# Ignore everything in the workspace except Team Infosoft website files and folder images
 *
 !/.gitignore
 !/index.html
@@ -13,11 +13,12 @@
 !/Contacts.html
 !/Contacts.css
 !/Team Infosoft.css
-!/Capture (2).PNG
-!/Screenshot 2025-05-30 112758.png
-!/Screenshot 2025-06-15 194115.png
-!/Screenshot 2025-06-21 152451.png
-!/Screenshot 2025-06-26 143941.png
-!/Screenshot 2025-06-26 144041.png
-!/Screenshot 2025-06-26 144122.png
-!/360_F_308697506_9dsBYHXm9FwuW0qcEqimAEXUvzTwfzwe.jpg
+!/*.png
+!/*.PNG
+!/*.jpg
+!/*.jpeg
+!/*.webp
+!/*.avif
+!/*.gif
+!/*.svg
+!/*.ico
